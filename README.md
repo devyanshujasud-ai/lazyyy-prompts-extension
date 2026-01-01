@@ -40,3 +40,4 @@ This extension uses Manifest V3 and is built with vanilla JavaScript.
 
 MIT
 
+
