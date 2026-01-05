@@ -32,9 +32,7 @@ A Chrome extension that automatically collects and organizes your ChatGPT prompt
 - **Tabs**: To navigate to prompts in your ChatGPT conversations
 - **Host permissions**: Only for `chatgpt.com` and `chat.openai.com`
 
-## Development
 
-This extension uses Manifest V3 and is built with vanilla JavaScript.
 
 ## License
 
