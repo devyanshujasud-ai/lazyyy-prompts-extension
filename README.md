@@ -18,7 +18,7 @@ A Chrome extension that automatically collects and organizes your ChatGPT prompt
 4. Click "Load unpacked" and select the extension directory
 5. Visit [ChatGPT](https://chatgpt.com) and start using the extension!
 
-## Usage
+## Usagee
 
 1. The extension automatically starts collecting prompts when you visit ChatGPT
 2. Click the extension icon in your toolbar to view all collected prompts
