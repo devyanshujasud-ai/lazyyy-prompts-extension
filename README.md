@@ -1,4 +1,4 @@
-# Lazy Prompts
+# Lazy Promptsssss
 
 A Chrome extension that automatically collects and organizes your ChatGPT prompts, making it easy to browse and revisit your conversation history.
 
